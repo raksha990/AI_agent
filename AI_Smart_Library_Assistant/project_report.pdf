@@ -1,0 +1,430 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2967 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(CIA-3 Project Report: AI Smart Library Assistant) Tj T*
+() Tj T*
+(Course: B.Tech Computer Science and Engineering \(Artificial Intelligence\)) Tj T*
+(Assignment: CIA-3 Mini Project) Tj T*
+(Project Title: AI Smart Library Assistant) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(1. Project Abstract) Tj T*
+(The AI Smart Library Assistant is an intelligent, agent-based library discovery and) Tj T*
+(circulation management system built with Python, Streamlit, Scikit-learn, Pandas, and) Tj T*
+(SQLite. Traditional library portals rely on rigid exact-title lookups and fail when a) Tj T*
+(desired textbook is out of stock. This project solves that limitation by implementing) Tj T*
+(a content-based Natural Language Processing \(NLP\) recommendation engine using TF-IDF) Tj T*
+(vectorization and Cosine Similarity, combined with a goal-oriented Smart Library) Tj T*
+(Agent. When a student queries a topic, checks book availability, or asks) Tj T*
+(conversational questions, the agent analyzes intent, computes semantic similarity) Tj T*
+(across 55 curated academic and general books, checks live SQLite shelf inventory,) Tj T*
+(automatically recommends available alternatives for out-of-stock books with) Tj T*
+(transparent explanations, and personalizes future suggestions using student borrowing) Tj T*
+(history.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(2. Introduction) Tj T*
+(University libraries contain thousands of technical and academic resources across) Tj T*
+(domains such as Artificial Intelligence, Machine Learning, Data Structures,) Tj T*
+(Programming, Computer Networks, and Database Management. Students frequently know) Tj T*
+(*what topic* they want to learn \(e.g., "feature engineering and scikit-learn" or) Tj T*
+("graph algorithms"\) rather than an exact book title. Moreover, popular textbooks often) Tj T*
+(have zero available copies during exam weeks. An intelligent AI assistant bridges this) Tj T*
+(gap by understanding natural-language interests, evaluating book metadata) Tj T*
+(semantically, and guiding students toward available, relevant resources.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(3. Problem Statement) Tj T*
+(Existing campus library software suffers from three major drawbacks:) Tj T*
+(1. Keyword-Only Search: Fails when students describe learning goals instead of exact) Tj T*
+(titles.) Tj T*
+(2. Dead-End Unavailability: Displays "Out of Stock" without suggesting equivalent) Tj T*
+(available textbooks.) Tj T*
+(3. Zero Personalization: Treats every student identically without learning from prior) Tj T*
+(borrowing history.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(4. Objectives) Tj T*
+0 -10 Td (Page 1 of 7) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2817 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(- Build a relational SQLite database \(Books, Students, Borrowing\) seeded with 55+) Tj T*
+(multi-category books.) Tj T*
+(- Implement an NLP recommendation engine using Scikit-learn TF-IDF and Cosine) Tj T*
+(Similarity.) Tj T*
+(- Design an AI Library Agent capable of intent detection, decision routing,) Tj T*
+(availability verification, and alternative selection.) Tj T*
+(- Support full borrowing and return workflows with automatic inventory updates and) Tj T*
+(14-day due dates.) Tj T*
+(- Deliver an intuitive, responsive multi-page Streamlit web interface suitable for) Tj T*
+(students and librarians.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(5. Existing System vs. Proposed System) Tj T*
+() Tj T*
+(| Aspect | Existing Library System | Proposed AI Smart Library Assistant |) Tj T*
+(| :--- | :--- | :--- |) Tj T*
+(| Search Mechanism | Exact title / author string match | Weighted multi-field search +) Tj T*
+(TF-IDF semantic fallback |) Tj T*
+(| Out-of-Stock Handling | Shows "Unavailable" dead-end | Automatically finds available) Tj T*
+(alternatives with explanations |) Tj T*
+(| Recommendations | None or static manual lists | Dynamic Cosine Similarity ranking +) Tj T*
+(borrowing history boost |) Tj T*
+(| User Interaction | Form-only CRUD screens | Conversational AI Library Chat Agent +) Tj T*
+(7-page dashboard |) Tj T*
+(| Data Grounding | Manual stock updates | Atomic SQLite transactions syncing quantity) Tj T*
+(and availability |) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(6. System Architecture) Tj T*
+() Tj T*
+(text) Tj T*
+(+-------------------------------------------------------------------+) Tj T*
+(|                     Streamlit UI \(app.py\)                         |) Tj T*
+(|  Home | Search | AI Recommend | Availability | Borrow | Chat | Admin |) Tj T*
+(+---------------------------------+---------------------------------+) Tj T*
+(                                  |) Tj T*
+(                                  v) Tj T*
+(+-------------------------------------------------------------------+) Tj T*
+(|              Intelligent Agent Layer \(library_agent.py\)           |) Tj T*
+(|  Intent Classifier -> Entity/Category Extractor -> Action Router  |) Tj T*
+(+-------------------+-----------------------------+-----------------+) Tj T*
+(                    |                             |) Tj T*
+(                    v                             v) Tj T*
+(+----------------------------------+  +-----------------------------+) Tj T*
+(| NLP Engine \(recommendation.py\)   |  | Search Engine \(book_search\) |) Tj T*
+(| TF-IDF Vectorizer + Cosine Sim   |  | Weighted Token Scoring      |) Tj T*
+0 -10 Td (Page 2 of 7) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2977 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(+-------------------+--------------+  +--------------+--------------+) Tj T*
+(                    |                                |) Tj T*
+(                    +----------------+---------------+) Tj T*
+(                                     |) Tj T*
+(                                     v) Tj T*
+(+-------------------------------------------------------------------+) Tj T*
+(|               SQLite Database Layer \(database.py\)                 |) Tj T*
+(|        Tables: Books  |  Students  |  Borrowing \(library.db\)      |) Tj T*
+(+-------------------------------------------------------------------+) Tj T*
+() Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(7. Modules Explanation) Tj T*
+(1. database.py: Initializes SQLite tables \(Books, Students, Borrowing\), imports) Tj T*
+(books.csv, enforces foreign keys, and executes atomic borrow_book\(\) and return_book\(\)) Tj T*
+(transactions.) Tj T*
+(2. book_search.py: Normalizes user queries into lowercase tokens and assigns weighted) Tj T*
+(relevance scores \(Title > Author/Category > Description\).) Tj T*
+(3. recommendation.py: Constructs a weighted document corpus for all books, fits a) Tj T*
+(TfidfVectorizer\(stop_words='english', ngram_range=\(1,2\)\), computes cosine_similarity,) Tj T*
+(ranks matches, generates human-readable explanations \(_extract_matching_terms\), finds) Tj T*
+(available alternatives, and builds student history profiles.) Tj T*
+(4. library_agent.py: Implements SmartLibraryAgent with 6 decision workflows) Tj T*
+(\(FIND_ALTERNATIVE, CHECK_AVAILABILITY, BORROWING_STATUS, PERSONALIZED_RECOMMEND,) Tj T*
+(SEARCH_AND_AVAILABILITY, TOPIC_RECOMMEND\) and logs transparent reasoning steps.) Tj T*
+(5. app.py: Multi-page Streamlit application presenting dashboards, interactive book) Tj T*
+(cards, availability filters, borrow/return buttons, chat interface, and admin) Tj T*
+(inventory controls.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(8. AI Algorithms Used) Tj T*
+() Tj T*
+(A. Term Frequency?Inverse Document Frequency \(TF-IDF\)) Tj T*
+(TF-IDF converts book metadata \(title, author, category, description\) into numerical) Tj T*
+(feature vectors:) Tj T*
+($$\\text{TF-IDF}\(t, d\) = \\text{TF}\(t, d\) \\times \\log\\left\(\\frac{N}{1 +) Tj T*
+(\\text{DF}\(t\)}\\right\)$$) Tj T*
+(Common English stopwords are removed, and both unigrams and bigrams \(ngram_range=\(1,) Tj T*
+(2\)\) are captured so phrases like *"machine learning"* or *"neural networks"* retain) Tj T*
+(semantic weight.) Tj T*
+() Tj T*
+(B. Cosine Similarity) Tj T*
+(Similarity between the student's interest vector $\\vec{q}$ and each book vector) Tj T*
+($\\vec{b}_i$ is computed as:) Tj T*
+($$\\text{similarity}\(\\vec{q}, \\vec{b}_i\) = \\frac{\\vec{q} \\cdot \\vec{b}_i}{\\|\\vec{q}\\|) Tj T*
+(\\, \\|\\vec{b}_i\\|}$$) Tj T*
+0 -10 Td (Page 3 of 7) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2376 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(Scores range from 0.0 \(unrelated\) to 1.0 \(identical semantic profile\).) Tj T*
+() Tj T*
+(C. Personalized & Alternative Scoring Heuristic) Tj T*
+(- Category Affinity Boost: Books matching a student's historical reading categories) Tj T*
+(receive a +0.05 ranking bonus.) Tj T*
+(- Duplicate Avoidance Penalty: Previously borrowed books receive a -0.15 priority) Tj T*
+(adjustment so fresh unread titles surface first.) Tj T*
+(- Alternative Book Selection: When a target book has availability == 'Unavailable',) Tj T*
+(the agent filters candidates strictly to availability == 'Available', adds +0.12 for) Tj T*
+(same-category alignment, ranks by Cosine Similarity, and extracts top overlapping TF-) Tj T*
+(IDF terms to explain *why* the alternative fits.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(9. Database Design) Tj T*
+() Tj T*
+(Table 1: Books) Tj T*
+(| Column | Type | Constraints |) Tj T*
+(| :--- | :--- | :--- |) Tj T*
+(| book_id | INTEGER | PRIMARY KEY AUTOINCREMENT |) Tj T*
+(| title | TEXT | NOT NULL |) Tj T*
+(| author | TEXT | NOT NULL |) Tj T*
+(| category | TEXT | NOT NULL |) Tj T*
+(| description | TEXT | NOT NULL |) Tj T*
+(| availability | TEXT | CHECK\(availability IN \('Available', 'Unavailable'\)\) |) Tj T*
+(| quantity | INTEGER | NOT NULL, CHECK\(quantity >= 0\) |) Tj T*
+() Tj T*
+(Table 2: Students) Tj T*
+(| Column | Type | Constraints |) Tj T*
+(| :--- | :--- | :--- |) Tj T*
+(| student_id | TEXT | PRIMARY KEY |) Tj T*
+(| name | TEXT | NOT NULL |) Tj T*
+(| email | TEXT | NOT NULL UNIQUE |) Tj T*
+() Tj T*
+(Table 3: Borrowing) Tj T*
+(| Column | Type | Constraints |) Tj T*
+(| :--- | :--- | :--- |) Tj T*
+(| borrow_id | INTEGER | PRIMARY KEY AUTOINCREMENT |) Tj T*
+(| student_id | TEXT | FOREIGN KEY -> Students\(student_id\) |) Tj T*
+(| book_id | INTEGER | FOREIGN KEY -> Books\(book_id\) |) Tj T*
+(| borrow_date | TEXT | NOT NULL \(YYYY-MM-DD\) |) Tj T*
+(| due_date | TEXT | NOT NULL \(YYYY-MM-DD\) |) Tj T*
+(| return_status | TEXT | CHECK\(return_status IN \('Borrowed', 'Returned'\)\) |) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(10. Implementation Summary) Tj T*
+(- Developed in modular Python 3.11+ files with clear type hints and comments.) Tj T*
+0 -10 Td (Page 4 of 7) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 2918 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(- Seeded with 55 books across 10 categories, including 6 intentionally unavailable) Tj T*
+(titles \(e.g., *Hands-On Machine Learning with Scikit-Learn*, *Introduction to) Tj T*
+(Algorithms \(CLRS\)*, *Fluent Python*\) for immediate verification of AI alternative) Tj T*
+(suggestions.) Tj T*
+(- Enforces strict grounding: the AI chat assistant never invents availability and) Tj T*
+(always reads live counts from SQLite.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(11. Testing & Test Cases) Tj T*
+() Tj T*
+(| ID | Test Case | Input / Action | Expected Result | Status |) Tj T*
+(| :--- | :--- | :--- | :--- | :--- |) Tj T*
+(| TC-01 | Smart Book Search | Search "Python" | Returns Python books ranked by) Tj T*
+(title/description weight | Pass |) Tj T*
+(| TC-02 | Interest Recommendation | Query "neural networks nlp transformers" | Returns) Tj T*
+(AI/NLP books with Cosine Similarity > 0.05 | Pass |) Tj T*
+(| TC-03 | Alternative Book Finder | Request alternatives for Book #7 \(Unavailable\) |) Tj T*
+(Returns available ML books with similarity explanation | Pass |) Tj T*
+(| TC-04 | Borrow Book | Borrow Book #4 for STU103 | Inserts loan, decrements quantity) Tj T*
+(from 2 to 1 | Pass |) Tj T*
+(| TC-05 | Return Book | Return active loan for Book #11 | Updates status to Returned,) Tj T*
+(increments quantity | Pass |) Tj T*
+(| TC-06 | Borrowing History | Fetch history for STU101 | Returns all past and active) Tj T*
+(loans for STU101 | Pass |) Tj T*
+(| TC-07 | AI Library Chat | Ask "Suggest an alternative to Hands-On Machine Learning") Tj T*
+(| Detects FIND_ALTERNATIVE, verifies 0 stock, lists available alternatives | Pass |) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(12. Results) Tj T*
+(The completed system successfully transforms a standard library database into an) Tj T*
+(interactive AI assistant. Students receive instant semantic recommendations with) Tj T*
+(transparent similarity scores, never hit a dead end when books are out of stock, and) Tj T*
+(can borrow/return books with real-time database consistency.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(13. Conclusion) Tj T*
+(The AI Smart Library Assistant demonstrates how classical NLP techniques \(TF-IDF and) Tj T*
+(Cosine Similarity\) combined with structured AI agent decision pipelines and relational) Tj T*
+(SQLite persistence create practical, explainable, and reliable campus software without) Tj T*
+(unnecessary infrastructure complexity.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(14. Future Enhancements) Tj T*
+(1. Integration of sentence-transformer embeddings \(all-MiniLM-L6-v2\) for deeper) Tj T*
+0 -10 Td (Page 5 of 7) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 3046 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(semantic synonym matching.) Tj T*
+(2. Automated overdue email reminders using SMTP/scheduled jobs.) Tj T*
+(3. Fine calculation and barcode/QR ISBN scanning via webcam.) Tj T*
+(4. Collaborative filtering combining peer borrowing patterns across departments.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(15. Viva Questions and Answers) Tj T*
+() Tj T*
+(1. Q: Why does this project qualify as an AI Agent rather than a normal CRUD app?) Tj T*
+(   A: A CRUD app only stores and retrieves exact records. Our SmartLibraryAgent) Tj T*
+(perceives natural-language input, classifies user intent, decides which analytical) Tj T*
+(workflow to invoke, transforms text into TF-IDF vectors, computes Cosine Similarity,) Tj T*
+(checks live constraints \(availability\), and autonomously selects explained) Tj T*
+(alternatives when a primary goal fails.) Tj T*
+() Tj T*
+(2. Q: How does TF-IDF work in recommendation.py?) Tj T*
+(   A: TF-IDF \(Term Frequency?Inverse Document Frequency\) assigns higher weights to) Tj T*
+(words that appear frequently in a specific book's title/description while down-) Tj T*
+(weighting common words across all books. We also use ngram_range=\(1, 2\) to preserve) Tj T*
+(two-word technical terms like *"deep learning"* or *"data structures"*.) Tj T*
+() Tj T*
+(3. Q: Why did you choose Cosine Similarity over Euclidean Distance?) Tj T*
+(   A: Book descriptions vary in length. Cosine Similarity measures the angle between) Tj T*
+(two TF-IDF vectors rather than their magnitude, making similarity comparisons fair) Tj T*
+(regardless of description length.) Tj T*
+() Tj T*
+(4. Q: How do you prevent the AI Chat Assistant from hallucinating book availability?) Tj T*
+(   A: Every chat response is synthesized directly from SQLite query results and Pandas) Tj T*
+(DataFrames \(availability and quantity columns\) at runtime?never from static text or) Tj T*
+(unconstrained generation.) Tj T*
+() Tj T*
+(5. Q: How are personalized recommendations generated without asking the user to fill a) Tj T*
+(form?) Tj T*
+(   A: The system queries the Borrowing table for the student's past and current books,) Tj T*
+(builds a combined interest profile from their titles, categories, and descriptions,) Tj T*
+(boosts matching categories, and penalizes already-borrowed book_ids so new unread) Tj T*
+(titles appear first.) Tj T*
+() Tj T*
+(6. Q: What happens in the database when a student borrows the last available copy of a) Tj T*
+(book?) Tj T*
+(   A: Inside borrow_book\(\), quantity is decremented from 1 to 0, and availability is) Tj T*
+(atomically updated from 'Available' to 'Unavailable' inside the same SQLite) Tj T*
+(transaction.) Tj T*
+() Tj T*
+(7. Q: Why use SQLite instead of storing everything only in books.csv?) Tj T*
+(   A: CSV files do not support relational foreign keys \(Students ? Borrowing ? Books\),) Tj T*
+(concurrent safe updates, or ACID transactions. SQLite provides serverless relational) Tj T*
+0 -10 Td (Page 6 of 7) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 1077 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(integrity in a single local library.db file.) Tj T*
+() Tj T*
+(------------------------------------------------------------------------------) Tj T*
+() Tj T*
+(16. Screenshots Checklist \(For Final CIA-3 Submission Printout\)) Tj T*
+(- [ ] Home Dashboard showing total books, availability metrics, and category bar) Tj T*
+(chart.) Tj T*
+(- [ ] Smart Book Search results for "Python" or "Russell".) Tj T*
+(- [ ] AI Book Recommendations page showing similarity scores and matched concepts.) Tj T*
+(- [ ] Book Availability table + AI Alternative Suggestions for an unavailable book.) Tj T*
+(- [ ] My Borrowed Books page showing an active loan, due date, and return button.) Tj T*
+(- [ ] AI Library Chat showing both a recommendation query and an unavailable-book) Tj T*
+(alternative query with Agent Reasoning expanded.) Tj T*
+(- [ ] Admin Dashboard showing book addition and borrowing records table.) Tj T*
+(- [ ] Terminal screenshot showing python -m unittest test_library_system.py -v passing) Tj T*
+(all 7 tests.) Tj T*
+0 -10 Td (Page 7 of 7) Tj ET
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000155 00000 n 
+0000000225 00000 n 
+0000000351 00000 n 
+0000003370 00000 n 
+0000003496 00000 n 
+0000006365 00000 n 
+0000006491 00000 n 
+0000009520 00000 n 
+0000009648 00000 n 
+0000012077 00000 n 
+0000012205 00000 n 
+0000015176 00000 n 
+0000015304 00000 n 
+0000018403 00000 n 
+0000018531 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+19661
+%%EOF

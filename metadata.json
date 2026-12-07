@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Library Assistant",
+  "description": "Intelligent AI library discovery, TF-IDF & Cosine Similarity recommendations, alternative book suggestions, borrowing management, and conversational library agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
